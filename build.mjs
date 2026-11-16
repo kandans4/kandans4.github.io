@@ -8,7 +8,7 @@ const images=gallery.map(g=>{assert.ok(/^\/media\/[\w./ -]+\.(png|jpg|jpeg|webp)
 const files=(await fs.readdir('templates')).filter(f=>f.endsWith('.html'));
 for(const file of files){let html=await fs.readFile('templates/'+file,'utf8');const data=JSON.parse(await fs.readFile('content/'+file.replace('.html','.json'),'utf8'));
  html=html.replace(/\{\{(text_\d+)\}\}/g,(_,key)=>{assert.equal(typeof data[key],'string','Missing field '+key);return escape(data[key]);});
- html=html.replace(/(<script id="portfolio-gallery" type="application\/json">)[\s\S]*?(<\/script>)/,'$1'+JSON.stringify(images).replace(/</g,'\\u003c')+'$2');
+ html=html.replace(/(<script id="portfolio-gallery" type="application\/json">)[\s\S]*?(<\/script>)/,(_,open,close)=>open+JSON.stringify(images).replace(/</g,'\\u003c')+close);
  html=html.replace('</footer>','<a href="https://app.pagescms.org" rel="nofollow" style="font:12px Arial;color:var(--c-777);align-self:flex-end">Edit site</a></footer>');
  assert.ok(!html.includes('/api/editor')&&!html.includes('/inline-editor.js'));
  await fs.writeFile('dist/'+file,html);if(file!=='index.html'){const slug=file.replace('.html','');await fs.mkdir('dist/'+slug,{recursive:true});await fs.writeFile('dist/'+slug+'/index.html',html);}
