@@ -1,0 +1,1138 @@
+{
+  "media": {
+    "input": "public/media",
+    "output": "/media",
+    "extensions": [
+      "png",
+      "jpg",
+      "jpeg",
+      "webp",
+      "pdf"
+    ]
+  },
+  "content": [
+    {
+      "name": "index",
+      "label": "Home",
+      "type": "file",
+      "path": "content/index.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "text_0",
+          "label": "History · Writing · Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_1",
+          "label": "Writing",
+          "type": "text"
+        },
+        {
+          "name": "text_2",
+          "label": "Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_3",
+          "label": "Contact",
+          "type": "text"
+        },
+        {
+          "name": "text_4",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_5",
+          "label": "A personal collection",
+          "type": "text"
+        },
+        {
+          "name": "text_6",
+          "label": "I’m Kandan, a history student and teaching fellow in the Bay Area. Her",
+          "type": "text"
+        },
+        {
+          "name": "text_7",
+          "label": "Explore my work ↓",
+          "type": "text"
+        },
+        {
+          "name": "text_8",
+          "label": "01 / Selected writing",
+          "type": "text"
+        },
+        {
+          "name": "text_9",
+          "label": " ",
+          "type": "text"
+        },
+        {
+          "name": "text_10",
+          "label": "These three essays grew out of HISC 23 at UC Santa Cruz. I valued the ",
+          "type": "text"
+        },
+        {
+          "name": "text_11",
+          "label": "Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_12",
+          "label": "Abstraction and Concreteness",
+          "type": "text"
+        },
+        {
+          "name": "text_13",
+          "label": "Performance and The Spectacle",
+          "type": "text"
+        },
+        {
+          "name": "text_14",
+          "label": "Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_15",
+          "label": "III",
+          "type": "text"
+        },
+        {
+          "name": "text_16",
+          "label": "Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_17",
+          "label": "Featured essay · Part III · Can be read on its own",
+          "type": "text"
+        },
+        {
+          "name": "text_18",
+          "label": "How fragments of information become a convincing picture of people, id",
+          "type": "text"
+        },
+        {
+          "name": "text_19",
+          "label": "II",
+          "type": "text"
+        },
+        {
+          "name": "text_20",
+          "label": "Performance and The Spectacle",
+          "type": "text"
+        },
+        {
+          "name": "text_21",
+          "label": "The shared social vocabulary that makes a performance legible—and the ",
+          "type": "text"
+        },
+        {
+          "name": "text_22",
+          "label": "I",
+          "type": "text"
+        },
+        {
+          "name": "text_23",
+          "label": "Abstraction and Concreteness in Relation to Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_24",
+          "label": "An examination of images, language, and the context that communication",
+          "type": "text"
+        },
+        {
+          "name": "text_25",
+          "label": "02 / Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_26",
+          "label": "Teaching, technical work, and learning with others.",
+          "type": "text"
+        },
+        {
+          "name": "text_27",
+          "label": "2026–Present",
+          "type": "text"
+        },
+        {
+          "name": "text_28",
+          "label": "Teaching Fellow",
+          "type": "text"
+        },
+        {
+          "name": "text_29",
+          "label": "Envisioneers",
+          "type": "text"
+        },
+        {
+          "name": "text_30",
+          "label": "Developing legal-education lessons with input from legal professionals",
+          "type": "text"
+        },
+        {
+          "name": "text_31",
+          "label": "2023 & 2024",
+          "type": "text"
+        },
+        {
+          "name": "text_32",
+          "label": "MEP Engineering Intern",
+          "type": "text"
+        },
+        {
+          "name": "text_33",
+          "label": "Meyers+",
+          "type": "text"
+        },
+        {
+          "name": "text_34",
+          "label": "Supported mechanical and electrical engineering projects through model",
+          "type": "text"
+        },
+        {
+          "name": "text_35",
+          "label": "2022 & 2026",
+          "type": "text"
+        },
+        {
+          "name": "text_36",
+          "label": "Tennis Coach",
+          "type": "text"
+        },
+        {
+          "name": "text_37",
+          "label": "Harbor Bay Tennis Club",
+          "type": "text"
+        },
+        {
+          "name": "text_38",
+          "label": "Designed and led lessons for students ages 5 to 16, working with fello",
+          "type": "text"
+        },
+        {
+          "name": "text_39",
+          "label": "03 / Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_40",
+          "label": "Ongoing",
+          "type": "text"
+        },
+        {
+          "name": "text_41",
+          "label": "PAM",
+          "type": "text"
+        },
+        {
+          "name": "text_42",
+          "label": "A private and local ecosystem.",
+          "type": "text"
+        },
+        {
+          "name": "text_43",
+          "label": "My notes, property, plans, workflow and places belong to the same life",
+          "type": "text"
+        },
+        {
+          "name": "text_44",
+          "label": "I direct its design and development with AI coding assistance, and hos",
+          "type": "text"
+        },
+        {
+          "name": "text_45",
+          "label": "↗",
+          "type": "text"
+        },
+        {
+          "name": "text_46",
+          "label": "Bay Area, California ",
+          "type": "text"
+        },
+        {
+          "name": "text_47",
+          "label": "(PDF)",
+          "type": "text"
+        },
+        {
+          "name": "text_48",
+          "label": "kandan.s@outlook.com",
+          "type": "text"
+        },
+        {
+          "name": "text_49",
+          "label": "510-502-2566",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "projects",
+      "label": "Projects",
+      "type": "file",
+      "path": "content/projects.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "text_0",
+          "label": "History · Writing · Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_1",
+          "label": "Writing",
+          "type": "text"
+        },
+        {
+          "name": "text_2",
+          "label": "Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_3",
+          "label": "Contact",
+          "type": "text"
+        },
+        {
+          "name": "text_4",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_5",
+          "label": "Independent work",
+          "type": "text"
+        },
+        {
+          "name": "text_6",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_7",
+          "label": "Tools I want to exist, and what I’m learning by building them.",
+          "type": "text"
+        },
+        {
+          "name": "text_8",
+          "label": "ONGOING",
+          "type": "text"
+        },
+        {
+          "name": "text_9",
+          "label": "PAM",
+          "type": "text"
+        },
+        {
+          "name": "text_10",
+          "label": "Personal Asset & Life Manager",
+          "type": "text"
+        },
+        {
+          "name": "text_11",
+          "label": "A private home for my notes, plans, finances, and daily needs. I shape",
+          "type": "text"
+        },
+        {
+          "name": "text_12",
+          "label": "Inside the project ↗",
+          "type": "text"
+        },
+        {
+          "name": "text_13",
+          "label": "Bay Area, California ",
+          "type": "text"
+        },
+        {
+          "name": "text_14",
+          "label": "(PDF)",
+          "type": "text"
+        },
+        {
+          "name": "text_15",
+          "label": "kandan.s@outlook.com",
+          "type": "text"
+        },
+        {
+          "name": "text_16",
+          "label": "510-502-2566",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "pam",
+      "label": "PAM",
+      "type": "file",
+      "path": "content/pam.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "text_0",
+          "label": "History · Writing · Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_1",
+          "label": "Writing",
+          "type": "text"
+        },
+        {
+          "name": "text_2",
+          "label": "Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_3",
+          "label": "Contact",
+          "type": "text"
+        },
+        {
+          "name": "text_4",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_5",
+          "label": "← Back to projects",
+          "type": "text"
+        },
+        {
+          "name": "text_6",
+          "label": "PAM / PERSONAL ASSET MANAGER",
+          "type": "text"
+        },
+        {
+          "name": "text_7",
+          "label": "My own interface. One connected ecosystem.",
+          "type": "text"
+        },
+        {
+          "name": "text_8",
+          "label": "A custom interface for my everyday life",
+          "type": "text"
+        },
+        {
+          "name": "text_9",
+          "label": "My role",
+          "type": "text"
+        },
+        {
+          "name": "text_10",
+          "label": "Product direction & design",
+          "type": "text"
+        },
+        {
+          "name": "text_11",
+          "label": "Development",
+          "type": "text"
+        },
+        {
+          "name": "text_12",
+          "label": "Built with AI coding assistance",
+          "type": "text"
+        },
+        {
+          "name": "text_13",
+          "label": "Status",
+          "type": "text"
+        },
+        {
+          "name": "text_14",
+          "label": "Working App · Constantly Evolving",
+          "type": "text"
+        },
+        {
+          "name": "text_15",
+          "label": "The starting point",
+          "type": "text"
+        },
+        {
+          "name": "text_16",
+          "label": "Life doesn’t fit neatly into separate apps.",
+          "type": "text"
+        },
+        {
+          "name": "text_17",
+          "label": "A reminder can be about an object I own. A place can be connected to a",
+          "type": "text"
+        },
+        {
+          "name": "text_18",
+          "label": "PAM is my attempt to put them in one place. It is designed for one per",
+          "type": "text"
+        },
+        {
+          "name": "text_19",
+          "label": "Inside PAM",
+          "type": "text"
+        },
+        {
+          "name": "text_20",
+          "label": "The pieces belong together.",
+          "type": "text"
+        },
+        {
+          "name": "text_21",
+          "label": "What interests me isn’t a single revolutionary feature. It’s having a ",
+          "type": "text"
+        },
+        {
+          "name": "text_22",
+          "label": " ",
+          "type": "text"
+        },
+        {
+          "name": "text_23",
+          "label": "01 / Assistant & home ",
+          "type": "text"
+        },
+        {
+          "name": "text_24",
+          "label": "My AI assistant lives in the same ecosystem as my calendar, notes, tas",
+          "type": "text"
+        },
+        {
+          "name": "text_25",
+          "label": "The body scan is a navigation choice: selecting an area opens related ",
+          "type": "text"
+        },
+        {
+          "name": "text_26",
+          "label": "For me: easy way to organize all my personal data",
+          "type": "text"
+        },
+        {
+          "name": "text_27",
+          "label": " ",
+          "type": "text"
+        },
+        {
+          "name": "text_28",
+          "label": "02 / Wallet",
+          "type": "text"
+        },
+        {
+          "name": "text_29",
+          "label": "I can import a bank statement, review transactions, organize spending ",
+          "type": "text"
+        },
+        {
+          "name": "text_30",
+          "label": "Utilizing local models to turn inconsistent statements into categoriza",
+          "type": "text"
+        },
+        {
+          "name": "text_31",
+          "label": "Continuing to develop legitimate use cases for it.",
+          "type": "text"
+        },
+        {
+          "name": "text_32",
+          "label": " ",
+          "type": "text"
+        },
+        {
+          "name": "text_33",
+          "label": "03 / Maps & travel",
+          "type": "text"
+        },
+        {
+          "name": "text_34",
+          "label": "Local maps and geofencing help predict travel time and recognize the d",
+          "type": "text"
+        },
+        {
+          "name": "text_35",
+          "label": "This is a personal record, kept on my server and accessible privately.",
+          "type": "text"
+        },
+        {
+          "name": "text_36",
+          "label": "This data allows my AI assistant to be involved in my daily needs.",
+          "type": "text"
+        },
+        {
+          "name": "text_37",
+          "label": "How I’m building it",
+          "type": "text"
+        },
+        {
+          "name": "text_38",
+          "label": "I define the system. AI helps implement it.",
+          "type": "text"
+        },
+        {
+          "name": "text_39",
+          "label": "I built the personal server that hosts PAM, and I’m learning how to tu",
+          "type": "text"
+        },
+        {
+          "name": "text_40",
+          "label": "This project represents my product decisions and ongoing learning as I",
+          "type": "text"
+        },
+        {
+          "name": "text_41",
+          "label": "+",
+          "type": "text"
+        },
+        {
+          "name": "text_42",
+          "label": "PAM is the app’s name. ",
+          "type": "text"
+        },
+        {
+          "name": "text_43",
+          "label": "The current implementation uses Next.js and React, with Prisma over SQ",
+          "type": "text"
+        },
+        {
+          "name": "text_44",
+          "label": "Its progressive web app supports offline note and task edits. A schedu",
+          "type": "text"
+        },
+        {
+          "name": "text_45",
+          "label": "Still evolving",
+          "type": "text"
+        },
+        {
+          "name": "text_46",
+          "label": "An ecosystem I can keep shaping.",
+          "type": "text"
+        },
+        {
+          "name": "text_47",
+          "label": "The wallet, AI assistant, maps, and travel tools are parts of the same",
+          "type": "text"
+        },
+        {
+          "name": "text_48",
+          "label": "I keep adjusting PAM around my own routines. I’m interested in what a ",
+          "type": "text"
+        },
+        {
+          "name": "text_49",
+          "label": "PAM itself always stays private. ",
+          "type": "text"
+        },
+        {
+          "name": "text_50",
+          "label": "More from this collection",
+          "type": "text"
+        },
+        {
+          "name": "text_51",
+          "label": "Read my writing ↗",
+          "type": "text"
+        },
+        {
+          "name": "text_52",
+          "label": "Bay Area, California ",
+          "type": "text"
+        },
+        {
+          "name": "text_53",
+          "label": "(PDF)",
+          "type": "text"
+        },
+        {
+          "name": "text_54",
+          "label": "kandan.s@outlook.com",
+          "type": "text"
+        },
+        {
+          "name": "text_55",
+          "label": "510-502-2566",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "abstraction-and-concreteness",
+      "label": "Writing · Abstraction and Concreteness",
+      "type": "file",
+      "path": "content/abstraction-and-concreteness.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "text_0",
+          "label": "History · Writing · Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_1",
+          "label": "Writing",
+          "type": "text"
+        },
+        {
+          "name": "text_2",
+          "label": "Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_3",
+          "label": "Contact",
+          "type": "text"
+        },
+        {
+          "name": "text_4",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_5",
+          "label": "← All writing",
+          "type": "text"
+        },
+        {
+          "name": "text_6",
+          "label": "Abstraction and Concreteness in Relation to Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_7",
+          "label": "Essay · 5 min read",
+          "type": "text"
+        },
+        {
+          "name": "text_8",
+          "label": "From coursework for HISC 23 at UC Santa Cruz, taught by Shaun Terry. P",
+          "type": "text"
+        },
+        {
+          "name": "text_9",
+          "label": "Part III: Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_10",
+          "label": "I · Abstraction and Concreteness",
+          "type": "text"
+        },
+        {
+          "name": "text_11",
+          "label": "II · Performance and The Spectacle",
+          "type": "text"
+        },
+        {
+          "name": "text_12",
+          "label": "III · Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_13",
+          "label": "Communication is a social process where information is shared, interpr",
+          "type": "text"
+        },
+        {
+          "name": "text_14",
+          "label": "Images don&#x27;t communicate meaning independently, their meanings ar",
+          "type": "text"
+        },
+        {
+          "name": "text_15",
+          "label": "Language isn&#x27;t immune to abstraction, it&#x27;s susceptible to ma",
+          "type": "text"
+        },
+        {
+          "name": "text_16",
+          "label": "Images becoming more abstract isn&#x27;t accidental. The concentrated ",
+          "type": "text"
+        },
+        {
+          "name": "text_17",
+          "label": "In conclusion, language and visuals exist on a spectrum between abstra",
+          "type": "text"
+        },
+        {
+          "name": "text_18",
+          "label": "References",
+          "type": "text"
+        },
+        {
+          "name": "text_19",
+          "label": "Debord, Guy. Society of the Spectacle. Detroit: Black & Red, 1970.",
+          "type": "text"
+        },
+        {
+          "name": "text_20",
+          "label": "Schudson, Michael. “Advertising as Capitalist Realism.” Advertising, t",
+          "type": "text"
+        },
+        {
+          "name": "text_21",
+          "label": "Back to writing",
+          "type": "text"
+        },
+        {
+          "name": "text_22",
+          "label": "Bay Area, California",
+          "type": "text"
+        },
+        {
+          "name": "text_23",
+          "label": "(PDF)",
+          "type": "text"
+        },
+        {
+          "name": "text_24",
+          "label": "kandan.s@outlook.com",
+          "type": "text"
+        },
+        {
+          "name": "text_25",
+          "label": "510-502-2566",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "performance-and-the-spectacle",
+      "label": "Writing · Performance and the Spectacle",
+      "type": "file",
+      "path": "content/performance-and-the-spectacle.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "text_0",
+          "label": "History · Writing · Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_1",
+          "label": "Writing",
+          "type": "text"
+        },
+        {
+          "name": "text_2",
+          "label": "Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_3",
+          "label": "Contact",
+          "type": "text"
+        },
+        {
+          "name": "text_4",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_5",
+          "label": "← All writing",
+          "type": "text"
+        },
+        {
+          "name": "text_6",
+          "label": "Performance and The Spectacle",
+          "type": "text"
+        },
+        {
+          "name": "text_7",
+          "label": "Essay · 6 min read",
+          "type": "text"
+        },
+        {
+          "name": "text_8",
+          "label": "From coursework for HISC 23 at UC Santa Cruz, taught by Shaun Terry. P",
+          "type": "text"
+        },
+        {
+          "name": "text_9",
+          "label": "Part III: Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_10",
+          "label": "I · Abstraction and Concreteness",
+          "type": "text"
+        },
+        {
+          "name": "text_11",
+          "label": "II · Performance and The Spectacle",
+          "type": "text"
+        },
+        {
+          "name": "text_12",
+          "label": "III · Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_13",
+          "label": "The spectacle is a social condition in which relations between people ",
+          "type": "text"
+        },
+        {
+          "name": "text_14",
+          "label": "Performance isn&#x27;t a true self reflection, it&#x27;s drawn from a ",
+          "type": "text"
+        },
+        {
+          "name": "text_15",
+          "label": "The spectacle, as Debord defines it, is “not a collection of images bu",
+          "type": "text"
+        },
+        {
+          "name": "text_16",
+          "label": "The spectacle provides the shared sedimented vocabulary that makes per",
+          "type": "text"
+        },
+        {
+          "name": "text_17",
+          "label": "The concentrated spectacle holds a structural advantage over the diffu",
+          "type": "text"
+        },
+        {
+          "name": "text_18",
+          "label": "Performance and the spectacle are dependent upon each other in specifi",
+          "type": "text"
+        },
+        {
+          "name": "text_19",
+          "label": "References",
+          "type": "text"
+        },
+        {
+          "name": "text_20",
+          "label": "Debord, Guy. Society of the Spectacle. Black & Red, 1970.",
+          "type": "text"
+        },
+        {
+          "name": "text_21",
+          "label": "Goffman, Erving. The Presentation of Self in Everyday Life. Doubleday,",
+          "type": "text"
+        },
+        {
+          "name": "text_22",
+          "label": "Vygotsky, Lev. Mind in Society. Harvard University Press, 1978.",
+          "type": "text"
+        },
+        {
+          "name": "text_23",
+          "label": "Back to writing",
+          "type": "text"
+        },
+        {
+          "name": "text_24",
+          "label": "Bay Area, California ",
+          "type": "text"
+        },
+        {
+          "name": "text_25",
+          "label": "(PDF)",
+          "type": "text"
+        },
+        {
+          "name": "text_26",
+          "label": "kandan.s@outlook.com",
+          "type": "text"
+        },
+        {
+          "name": "text_27",
+          "label": "510-502-2566",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "mass-communication",
+      "label": "Writing · Mass Communication",
+      "type": "file",
+      "path": "content/mass-communication.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "text_0",
+          "label": "History · Writing · Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_1",
+          "label": "Writing",
+          "type": "text"
+        },
+        {
+          "name": "text_2",
+          "label": "Experience",
+          "type": "text"
+        },
+        {
+          "name": "text_3",
+          "label": "Contact",
+          "type": "text"
+        },
+        {
+          "name": "text_4",
+          "label": "Projects",
+          "type": "text"
+        },
+        {
+          "name": "text_5",
+          "label": "← All writing",
+          "type": "text"
+        },
+        {
+          "name": "text_6",
+          "label": "Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_7",
+          "label": "Essay · 6 min read",
+          "type": "text"
+        },
+        {
+          "name": "text_8",
+          "label": "From coursework for HISC 23 at UC Santa Cruz, taught by Shaun Terry. P",
+          "type": "text"
+        },
+        {
+          "name": "text_9",
+          "label": "Part III: Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_10",
+          "label": "I · Abstraction and Concreteness",
+          "type": "text"
+        },
+        {
+          "name": "text_11",
+          "label": "II · Performance and The Spectacle",
+          "type": "text"
+        },
+        {
+          "name": "text_12",
+          "label": "III · Abstraction and Mass Communication",
+          "type": "text"
+        },
+        {
+          "name": "text_13",
+          "label": "Mass communication is the circulation of ideas, images and content to ",
+          "type": "text"
+        },
+        {
+          "name": "text_14",
+          "label": "Mass communication abstracts what it transmits through how it delivers",
+          "type": "text"
+        },
+        {
+          "name": "text_15",
+          "label": "Through this abstracted format mass communication circulates not just ",
+          "type": "text"
+        },
+        {
+          "name": "text_16",
+          "label": "These combined fragments build composite images that feel epistemicall",
+          "type": "text"
+        },
+        {
+          "name": "text_17",
+          "label": "These composite images don&#x27;t stay mental. They become the basis f",
+          "type": "text"
+        },
+        {
+          "name": "text_18",
+          "label": "Mass communication doesn&#x27;t just circulate abstraction, it produce",
+          "type": "text"
+        },
+        {
+          "name": "text_19",
+          "label": "References",
+          "type": "text"
+        },
+        {
+          "name": "text_20",
+          "label": "Debord, Guy. Society of the Spectacle. Black & Red, 1970.",
+          "type": "text"
+        },
+        {
+          "name": "text_21",
+          "label": "Goffman, Erving. The Presentation of Self in Everyday Life. Doubleday,",
+          "type": "text"
+        },
+        {
+          "name": "text_22",
+          "label": "Schudson, Michael. “Advertising as Capitalist Realism.” Advertising, t",
+          "type": "text"
+        },
+        {
+          "name": "text_23",
+          "label": "Voloshinov, V.N. Marxism and the Philosophy of Language. Seminar Press",
+          "type": "text"
+        },
+        {
+          "name": "text_24",
+          "label": "Back to writing",
+          "type": "text"
+        },
+        {
+          "name": "text_25",
+          "label": "Bay Area, California ",
+          "type": "text"
+        },
+        {
+          "name": "text_26",
+          "label": "(PDF)",
+          "type": "text"
+        },
+        {
+          "name": "text_27",
+          "label": "kandan.s@outlook.com",
+          "type": "text"
+        },
+        {
+          "name": "text_28",
+          "label": "510-502-2566",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "pam-gallery",
+      "label": "PAM screenshots",
+      "type": "file",
+      "path": "content/gallery.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "screenshots",
+          "label": "Screenshots",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "image",
+              "label": "Screenshot",
+              "type": "image",
+              "required": true
+            },
+            {
+              "name": "title",
+              "label": "Tab title",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "caption",
+              "label": "What this shows",
+              "type": "text"
+            },
+            {
+              "name": "alt",
+              "label": "Image description",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
